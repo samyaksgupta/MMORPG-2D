@@ -13,7 +13,7 @@ config_version=5
 config/name="wonderland"
 run/main_scene="uid://dci7q3di2balm"
 config/features=PackedStringArray("4.8", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="uid://cxsqgi8ykkxm4"
 
 [display]
 
